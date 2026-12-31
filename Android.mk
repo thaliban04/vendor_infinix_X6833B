@@ -1,22 +1,22 @@
 #
-# Automatically generated file. DO NOT MODIFY
+# Updated to 250217V908 firmware (with Fenrir lk.img) for Lunaris-AOSP 16.2
 #
 
 LOCAL_PATH := $(call my-dir)
 
 ifeq ($(TARGET_DEVICE),X6833B)
 
-$(call add-radio-file-sha1-checked,radio/dpm.img,070d542ebcf8585c2aeeb61aae8ed62512f781f3)
-$(call add-radio-file-sha1-checked,radio/gz.img,a1a067fd6e43151be5bf8ba9e6380d94a01534c3)
-$(call add-radio-file-sha1-checked,radio/lk.img,63232ca296155867aee64542d5a81baad399d743)
-$(call add-radio-file-sha1-checked,radio/logo.img,6880e4d79553d71080b80a0224d6a0e1ea21aa91)
-$(call add-radio-file-sha1-checked,radio/mcupm.img,602e60cd2f698d880ccb2556ef50d824dbef506d)
-$(call add-radio-file-sha1-checked,radio/md1img.img,ef8ad7e8805e4df534c8030c35124a0158909bea)
-$(call add-radio-file-sha1-checked,radio/pi_img.img,8760971ea7b035a4d72203646977e2983b46d439)
-$(call add-radio-file-sha1-checked,radio/scp.img,617c60c531f8dbc081839f61f607920634c4b954)
-$(call add-radio-file-sha1-checked,radio/spmfw.img,74fe938a136837875b61df7001a5b4bb78a5c099)
-$(call add-radio-file-sha1-checked,radio/sspm.img,3cc6bd95266de109e8d286571ede511ee887fea0)
-$(call add-radio-file-sha1-checked,radio/tee.img,8933a18a8cf76b8b6929a0574224a2321ca2aaa3)
-$(call add-radio-file-sha1-checked,radio/tkv.img,3cefad774a28d72f2dc0947e946dfd3c2359e9ba)
+$(call add-radio-file-sha1-checked,radio/dpm.img,52859f73ff0d7ceeb2c39684bb74f736a3b5514e)
+$(call add-radio-file-sha1-checked,radio/gz.img,8d463a2237b33c08a6c3545a23569c3ce548561d)
+$(call add-radio-file-sha1-checked,radio/lk.img,3597b86beeab515d04c912d4a8be87ead1ddb92e)
+$(call add-radio-file-sha1-checked,radio/logo.img,4ee10234fa4d5c09078ebfe1be43d07ff0b60836)
+$(call add-radio-file-sha1-checked,radio/mcupm.img,45a5ec39faaa6fcab0fdb3cb4b64ca218539639c)
+$(call add-radio-file-sha1-checked,radio/md1img.img,584c99c64814bb7e43d5031f21c327597829d45c)
+$(call add-radio-file-sha1-checked,radio/pi_img.img,e1a9b63b0fac67d32689fe317ae5e03558a9455b)
+$(call add-radio-file-sha1-checked,radio/scp.img,07a7e798d39fa533775531ad4d3d98c90b4bfb40)
+$(call add-radio-file-sha1-checked,radio/spmfw.img,20947d81f50eb68730e667fdbf78974eb4087bd5)
+$(call add-radio-file-sha1-checked,radio/sspm.img,4f2a3c323c1aba9e49d46b8f0282a85a8df273f9)
+$(call add-radio-file-sha1-checked,radio/tee.img,162f45e5897288bfb4b7beae2fa0a8b85f79c1c3)
+$(call add-radio-file-sha1-checked,radio/tkv.img,50f5caa1f42db3e14a3b02ae24d32942fed162cf)
 
 endif
